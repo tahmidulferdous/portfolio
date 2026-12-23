@@ -456,11 +456,19 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       {project.video && <VideoPlayer src={project.video} inView={inView} metric={project.metric} />}
 
       <div className="p-4 md:p-5">
-        <div className="flex items-baseline justify-between gap-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h3 className="text-lg font-medium tracking-tight">{project.title}</h3>
-          <span className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
-            {project.date} · {project.tag}
-          </span>
+          <div className="flex items-center gap-2">
+            {!project.video && project.metric && (
+              <span className="rounded-full border border-border bg-background/70 px-2 py-0.5 font-mono text-[10px]">
+                <span className="text-muted-foreground">{project.metric.label} </span>
+                <span className="text-brand">{project.metric.value}</span>
+              </span>
+            )}
+            <span className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+              {project.date} · {project.tag}
+            </span>
+          </div>
         </div>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{project.blurb}</p>
         <div className="mt-4 flex flex-wrap items-center gap-1.5">
@@ -631,11 +639,11 @@ function Contact({ profile }: { profile: ProfileData }) {
             Contact
           </p>
           <h2 className="mt-3 max-w-2xl text-balance text-3xl font-medium tracking-tight sm:text-4xl md:text-5xl leading-tight">
-            Have a vision problem worth solving?
+            Have a vision or ML problem worth solving?
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            I'm open to CV / ML engineering roles, research collaborations, and freelance work.
-            Reach out — I reply within a day.
+            I'm open to ML, AI, CV, and software engineering roles, research collaborations, and
+            freelance work. Reach out — I reply within a day.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
             <a

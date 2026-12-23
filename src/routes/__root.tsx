@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Portfolio of Kashfi (Tahmidul Bin Ferdous) — Computer Vision & Deep Learning Engineer building object detection, generative and assistive vision systems.",
+          "Portfolio of Kashfi (Tahmidul Bin Ferdous) — Computer Vision, ML & AI Engineer building vision pipelines, LLM evaluation/safety tools, and desktop/CLI software.",
       },
       { name: "author", content: "Tahmidul Bin Ferdous (Kashfi)" },
       {
@@ -91,7 +91,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "CV/DL engineer building object detection, generative and assistive vision systems.",
+          "Computer Vision, ML & AI Engineer building vision pipelines, LLM tools, and desktop/CLI software.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://tahmidkashfi.dev" },
@@ -101,7 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "twitter:description",
         content:
-          "CV/DL engineer building object detection, generative and assistive vision systems.",
+          "Computer Vision, ML & AI Engineer building vision pipelines, LLM tools, and desktop/CLI software.",
       },
       { name: "twitter:image", content: "https://tahmidkashfi.dev/content/professional.jpg" },
     ],
@@ -125,9 +125,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           alternateName: "Kashfi",
           url: "https://tahmidkashfi.dev",
           image: "https://tahmidkashfi.dev/content/professional.jpg",
-          jobTitle: "Computer Vision & Deep Learning Engineer",
+          jobTitle: "Computer Vision, ML & AI Engineer",
           sameAs: [
-            "https://github.com/AI-human",
+            "https://github.com/tahmidulferdous",
             "https://www.linkedin.com/in/tahmidul-kashfi",
             "https://www.kaggle.com/tahmidulkashfi",
             "https://leetcode.com/u/tahmidulkashfi15/",
